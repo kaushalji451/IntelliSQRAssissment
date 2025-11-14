@@ -1,0 +1,34 @@
+{
+  "compilerOptions": {
+    /* File Layout */
+    "rootDir": "src",
+    "outDir": "dist",
+
+    /* Environment Settings */
+    "module": "NodeNext",
+    "target": "ES2020",
+    "moduleResolution": "NodeNext",
+
+    /* TypeScript Helpers */
+    "esModuleInterop": true,
+    "strict": true,
+    "skipLibCheck": true,
+
+    /* Optional Features */
+    "sourceMap": true,
+    "declaration": true,
+    "declarationMap": true,
+    "isolatedModules": true,
+
+    /* Modern TS behavior */
+    "noUncheckedIndexedAccess": true,
+    "exactOptionalPropertyTypes": true,
+
+    /* Disable these for ESM to avoid confusion */
+    "verbatimModuleSyntax": false,
+
+    /* For JSX (you can remove if not using React) */
+    "jsx": "react-jsx"
+  },
+  "include": ["src"]
+}
